@@ -1,0 +1,29 @@
+# MiMo-LongContext-Agent-Benchmark Dependencies
+# Core
+aiohttp>=3.9.0
+asyncio-throttle>=1.0.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Logging
+structlog>=24.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+pytest-cov>=4.0.0
+
+# Code Analysis
+radon>=6.0.0
+
+# Utilities
+tqdm>=4.66.0
+click>=8.1.0
+tabulate>=0.9.0

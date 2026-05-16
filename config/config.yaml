@@ -1,0 +1,49 @@
+﻿# MiMo-LongContext-Agent-Benchmark Configuration
+api:
+  base_url: "https://api.mimo.xiaomi.com/v1"
+  api_key: "${MIMO_API_KEY}"
+  model: "MiMo-V2.5-Pro"
+  timeout: 300
+  max_retries: 3
+
+benchmark:
+  long_context:
+    min_tokens: 50000
+    max_tokens: 200000
+    sample_count: 100
+    test_dimensions:
+      - summarization
+      - extraction
+      - qa
+      - structure_parsing
+
+  codebase:
+    min_files: 50
+    max_files: 500
+    analysis_types:
+      - architecture
+      - security_scan
+      - refactor_suggestions
+      - interface_audit
+
+  multi_agent:
+    agent_count: 4
+    concurrent_tasks: 10
+    task_complexity: [simple, medium, complex]
+
+  concurrency:
+    min_qps: 10
+    max_qps: 100
+    ramp_up_seconds: 60
+    sustain_seconds: 300
+
+metrics:
+  track_token_usage: true
+  track_latency: true
+  track_accuracy: true
+  output_dir: "reports"
+
+logging:
+  level: "INFO"
+  format: "json"
+  output: "logs/benchmark.log"
